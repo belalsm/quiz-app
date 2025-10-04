@@ -1,0 +1,241 @@
+/* Global */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 90%;
+  max-width: 600px;
+  padding: 20px;
+  color: #fff;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 5px #000;
+}
+
+/* Card layout */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Question */
+.question-count {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.question-text {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+/* Timer */
+.timer {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffd700;
+  font-size: 1.1rem;
+}
+
+/* Radio buttons */
+.radio-label {
+  display: block;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.radio-label:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+.radio-label input {
+  margin-right: 10px;
+}
+
+/* Buttons */
+.btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #ff7e5f;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #feb47b;
+}
+
+/* Score section */
+.score-section {
+  text-align: center;
+}
+
+.answers-list {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.answer-item {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .question-text {
+    font-size: 1rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+/* Correct/Wrong highlights */
+.correct {
+  background-color: rgba(34,197,94,0.3);
+  color: #22c55e;
+  border-radius: 8px;
+  padding: 3px 6px;
+}
+
+.wrong {
+  background-color: rgba(239,68,68,0.3);
+  color: #ef4444;
+  border-radius: 8px;
+  padding: 3px 6px;
+}
+
+/* Buttons layout */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.buttons .btn {
+  flex: 1;
+  margin: 0 5px;
+}
+
+/* Radio buttons */
+.radio-label {
+  display: block;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.radio-label:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+.radio-label input {
+  margin-right: 10px;
+}
+/* Progress bar container */
+.progress-bar {
+  width: 100%;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+  height: 10px;
+  margin-bottom: 20px;
+}
+
+/* Progress indicator */
+.progress {
+  height: 100%;
+  background: #22c55e;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+/* Timer bar container */
+.timer-bar-container {
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  height: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+/* Timer bar */
+.timer-bar {
+  height: 100%;
+  background: #fbbf24;
+  transition: width 1s linear;
+  border-radius: 10px;
+}
+/* Light theme (default) */
+.app.light {
+  background: linear-gradient(to bottom right, #f0f4f8, #d9e2ec);
+  color: #111;
+}
+
+/* Dark theme */
+.app.dark {
+  background: linear-gradient(to bottom right, #111, #333);
+  color: #f0f4f8;
+}
+
+/* Buttons adapt to theme */
+.app.light .btn {
+  background-color: #22c55e;
+  color: #fff;
+}
+
+.app.dark .btn {
+  background-color: #fbbf24;
+  color: #111;
+}
+
+/* Card styling */
+.app.light .card {
+  background: #fff;
+  color: #111;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.app.dark .card {
+  background: #222;
+  color: #f0f4f8;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* Progress bar colors */
+.app.light .progress { background: #22c55e; }
+.app.dark .progress { background: #fbbf24; }
+
+/* Timer bar colors */
+.app.light .timer-bar { background: #fbbf24; }
+.app.dark .timer-bar { background: #22c55e; }
